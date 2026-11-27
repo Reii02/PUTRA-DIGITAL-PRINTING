@@ -1,0 +1,46 @@
+:root{--bone:#FAF8F5;--sage:#2C3E35;--clay:#C88A55}
+body{text-rendering:optimizeLegibility}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+h1,h2,h3{letter-spacing:-.01em;text-wrap:balance}
+
+/* Mockup ponsel */
+.phone{width:260px;aspect-ratio:9/18;border:8px solid var(--sage);border-radius:2.4rem;background:var(--sage);box-shadow:0 30px 60px -25px rgba(44,62,53,.55);overflow:hidden}
+.phone-sm{width:200px}
+.cover{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1.5rem;color:#FAF8F5;transition:background .4s}
+.cover-sage{background:radial-gradient(circle at 20% 15%,#43604f 0,#2C3E35 60%)}
+.cover-floral{background:linear-gradient(160deg,#e9c9bf,#c88a55)}
+.cover-bone{background:linear-gradient(160deg,#f2ece3,#d9cfc0);color:#2C3E35}
+.cover-adat{background:linear-gradient(160deg,#7a3b25,#c88a55)}
+.cover-dark{background:linear-gradient(160deg,#16201b,#3b3328)}
+.cover-sky{background:linear-gradient(160deg,#cfd9d2,#8fa89a)}
+
+/* Satu momen masuk di hero */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-in{animation:rise .7s ease-out both}
+
+/* Langkah */
+.steps li{border-top:2px solid var(--clay);padding-top:1.25rem}
+.step-n{font-family:"Cormorant Garamond",serif;font-size:2.5rem;font-weight:600;color:var(--clay);line-height:1}
+
+/* Kartu tema */
+.theme-card{border-radius:1.25rem;overflow:hidden;background:#fff;border:1px solid rgba(44,62,53,.12)}
+.theme-thumb{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;color:#FAF8F5}
+.theme-thumb.cover-bone,.theme-thumb.cover-sky{color:#2C3E35}
+
+/* Filter */
+.chip{border:1px solid rgba(44,62,53,.3);border-radius:999px;padding:.5rem 1.1rem;font-size:.875rem;font-weight:600;transition:all .2s}
+.chip[aria-pressed="true"]{background:var(--sage);color:var(--bone);border-color:var(--sage)}
+
+/* Harga */
+.plan{border:1px solid rgba(44,62,53,.15);border-radius:1.5rem;padding:2rem;display:flex;flex-direction:column;background:var(--bone)}
+.plan-hot{background:var(--sage);color:var(--bone);border-color:var(--sage);box-shadow:0 25px 50px -20px rgba(44,62,53,.5)}
+@media(min-width:1024px){.plan-hot{transform:translateY(-14px)}}
+
+/* FAQ */
+.faq-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.faq-panel.open{grid-template-rows:1fr}
+.faq-panel>div{overflow:hidden}
+.faq-btn svg{transition:transform .3s}
+.faq-btn[aria-expanded="true"] svg{transform:rotate(45deg)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
